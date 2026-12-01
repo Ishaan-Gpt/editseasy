@@ -1,0 +1,7 @@
+{
+  "name": "editseasy",
+  "version": "0.1.0",
+  "description": "Edit a talking-head video with editseasy: /editseasy <video>. Sets up the desktop app on first use.",
+  "homepage": "https://editseasy.com",
+  "author": { "name": "editseasy" }
+}

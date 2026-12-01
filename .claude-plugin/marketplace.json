@@ -1,0 +1,18 @@
+{
+  "name": "editseasy",
+  "owner": {
+    "name": "editseasy",
+    "url": "https://editseasy.com"
+  },
+  "plugins": [
+    {
+      "name": "editseasy",
+      "source": "./plugins/editseasy",
+      "description": "Edit talking-head videos from Claude Code: /editseasy <video>. Installs the editseasy desktop app on first use.",
+      "homepage": "https://editseasy.com"
+    }
+  ],
+  "metadata": {
+    "description": "editseasy: edit talking-head videos from Claude Code."
+  }
+}
